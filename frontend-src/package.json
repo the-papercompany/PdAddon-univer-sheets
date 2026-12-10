@@ -1,0 +1,17 @@
+{
+  "name": "pd-addon-univer-sheets-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vite build"
+  },
+  "dependencies": {
+    "@univerjs/preset-sheets-core": "1.6.3",
+    "@univerjs/presets": "1.6.3",
+    "xlsx": "0.18.5"
+  },
+  "devDependencies": {
+    "vite": "8.4.2"
+  }
+}
